@@ -1,0 +1,14 @@
+{
+    "name": "php-website/fast-mvc",
+    "description": "A fast PHP website with lightweight MVC structure",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {},
+    "config": {
+        "optimize-autoloader": true
+    }
+}
